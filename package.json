@@ -1,0 +1,17 @@
+{
+  "name": "storacha",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "@storacha/client": "^1.8.4",
+    "files-from-path": "^1.1.4"
+  }
+}
